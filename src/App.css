@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --template-bg: #f0fdf4;
+  --template-dark: #065f46;
+  --template-primary: #059669;
+  --template-accent: #10b981;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: radial-gradient(circle at top left, #dcfce7 0%, #f0fdf4 45%, #f8fafc 100%);
+  color: #0b1f1a;
+}
